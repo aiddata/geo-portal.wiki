@@ -24,18 +24,18 @@ Layers are the fundamental component of the Toolbox and define a dataset that is
 |key (required)				|the cartodb key used to identify a layer |
 |description				|details about the layer. May contain simple html |
 |filters 					|filters allow you to defined specific subsets of the layer which the user can sort by. This field contains a subcategory for each filter which have their own title and SQL 
-							<br> fields (both fields are required for each filter you create). 
-							<br>The title is what is displayed in the toolbox and the SQL field is the actual SQL query string that will be  
-							<br>interpreted by CartoDB to determine what portion of the original layer is returned. |
+<br> fields (both fields are required for each filter you create). 
+<br>The title is what is displayed in the toolbox and the SQL field is the actual SQL query string that will be  
+<br>interpreted by CartoDB to determine what portion of the original layer is returned. |
 |link 						|URL used for the “More info” link that is displayed below the description |
 |centerlat, centerlon, zoom |defined zoom to extent button and extent when page is opened using hashtag url.  Ex. http://www.ccbbirds.org/maps/#eagles 
-							<br>	zoom levels are integers from 3 to 18 where: 
-							<br>	     3  = Multiple continents 
-							<br>	     5  = United States 
-							<br>	     8  = State of Virginia 
-							<br>	    11 = City of Richmond, VA 
-							<br>	    14 = City of Williamsburg, VA 
-							<br>	    18 = Individual buildings |
+<br>	zoom levels are integers from 3 to 18 where: 
+<br>	     3  = Multiple continents 
+<br>	     5  = United States 
+<br>	     8  = State of Virginia 
+<br>	    11 = City of Richmond, VA 
+<br>	    14 = City of Williamsburg, VA 
+<br>	    18 = Individual buildings |
 
 
 
