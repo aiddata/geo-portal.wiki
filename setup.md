@@ -8,6 +8,7 @@
   ```
   bash /path/to/repo/carto-template-master/build.sh /path/to/desired/directory
   ```
+- Move files to server (scp, ftp client, etc.) if not already working on server
 - Your page should now be stood up
 
 ##Dependencies##
