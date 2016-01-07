@@ -5,7 +5,7 @@ Welcome to the carto-template wiki!
 
 stuff
 
-##Toolbox and Editor
+##Toolbox & Editor
 
 stuff
 
