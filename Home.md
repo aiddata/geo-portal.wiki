@@ -5,9 +5,9 @@ Welcome to the carto-template wiki!
 
 direction for cloning the carto-template page on to your server
 
-##[Toolbox & Editor](Toolbox & Editor)
+##[Editor](Editor)
 
-how to add, edit and manage CartoDB visualization for your page
+how to add, edit and manage CartoDB visualizations for your page
 
 ##[Mapping Portal](Mapping Portal)
 
