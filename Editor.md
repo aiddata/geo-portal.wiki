@@ -25,13 +25,6 @@ Layers are the fundamental component of the Toolbox and define a dataset that is
 |description				|details about the layer. May contain simple html |
 |link 						|URL used for the “More info” link that is displayed below the description |
 |filters 					|filters allow you to defined specific subsets of the layer which the user can sort by. This field contains a subcategory for each filter which have their own title and SQL |
-
-
-
-
-
-
-
 |							|fields (both fields are required for each filter you create). |
 |							|The title is what is displayed in the toolbox and the SQL field is the actual SQL query string that will be  |
 |							|interpreted by CartoDB to determine what portion of the original layer is returned. |
