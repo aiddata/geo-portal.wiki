@@ -5,11 +5,11 @@ Welcome to the carto-template wiki!
 
 stuff
 
-##Toolbox & Editor
+##[Toolbox & Editor](Toolbox & Editor)
 
 stuff
 
-##Mapping Portal
+##[Mapping Portal](Mapping Portal)
 
 stuff
 
