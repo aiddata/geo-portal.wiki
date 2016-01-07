@@ -3,15 +3,15 @@ Welcome to the carto-template wiki!
 
 ##[Setup](Setup)
 
-stuff
+direction for cloning the carto-template page on to your server
 
 ##[Toolbox & Editor](Toolbox & Editor)
 
-stuff
+how to add, edit and manage CartoDB visualization for your page
 
 ##[Mapping Portal](Mapping Portal)
 
-stuff
+navigating the mapping portal and features
 
 ##Example Sites
 
