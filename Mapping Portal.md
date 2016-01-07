@@ -14,26 +14,15 @@ The Layers Toolbox is located on the left of the Mapping Portal page and provide
 
 IMG
 
-Toggle Layer  Toolbox
-To close or open the toolbox click the directional carat (“<” or “>”) in the top right corner of the Toolbox. 
-Groups
-Some layers may be grouped which allows them to be displayed at the same time.
-(See: Editor > Fields > Group for details on setting up groups)
-
-Zoom to Extent
-Layers with an extent defined will have a “Zoom to Extent” button available below the layer name. This will button will adjust the map to the predefined extents.
-
-Description
-The layer description contains details or general information about the layer. This may contain links, images or other basic HTML elements.
-
-More Info Link
-The “More Info” link provides a link to a page where additional details about the layer can be found.
-
-Filters
-Layer filters allow the user to select a subsection of the current layer. By default no filters are selected and all data for the layer is available.
-
-Fields
-to be added
+|Feature 			|Description 	
+|---				|---			
+|Hide/Show Toolbox 	|To close or open the toolbox click the directional carat (“<” or “>”) in the top right corner of the Toolbox.
+|Groups 			|Some layers may be grouped which allows them to be displayed at the same time. (See: Editor > Fields > Group for details on setting up groups)
+|Zoom to Extent 	|Layers with an extent defined will have a “Zoom to Extent” button available below the layer name. This will button will adjust the map to the predefined extents.
+|Description 		|The layer description contains details or general information about the layer. This may contain links, images or other basic HTML elements.
+|More Info Link 	|The “More Info” link provides a link to a page where additional details about the layer can be found.
+|Filters 			|Layer filters allow the user to select a subsection of the current layer. By default no filters are selected and all data for the layer is available.
+|Fields 			|to be added
 
 
 
@@ -51,48 +40,38 @@ The Map displays geospatial data and contains a number of useful tools and featu
 
 Map buttons are located in the top left corner of the map and provide several useful features.
 
-Toggle Draw Tools
-This button toggles the draw tools located along the left side of the map below the Map Buttons. The Draw Tools provide the ability to draw a variety of shapes on the map as well as measure distances (more details on Draw Tools below).
+IMG
 
-Generate Link
-The Generate Link button saves the current map state to a URL that you can bookmark and revisit later or share with others. After clicking on the Generate Link button the address bar will automatically be updated and is ready to be copied or bookmarked.
+|Button |Description 	|
+|---	|---		 	|
+Toggle Draw Tools 	 	|This button toggles the draw tools located along the left side of the map below the Map Buttons. The Draw Tools provide the ability to draw a variety of shapes on the map as well as measure distances (more details on Draw Tools below). |
+|Generate Link 			|The Generate Link button saves the current map state to a URL that you can bookmark and revisit later or share with others. After clicking on the Generate Link button the address bar will automatically be updated and is ready to be copied or bookmarked. |
+|Print Report 			|Use the Print Report button to generate a one page PDF report based on the current map state. The report will include the current map view, the current active legend, the names of all active layer, the coordinates of the map center, the date the report was generated and a link to map at the time the report was generated. |
+|Search 				|The search tool opens up a small window just below the Map Buttons which will allow you to search for a location by coordinates or using a place name or address. When the search finds a location, it places a marker on the map for you to identify the location. To remove the marker just click the “Clear” button in the search window.
+You can open and close the search window by clicking on the Search button at any time.|
 
-Print Report
-Use the Print Report button to generate a one page PDF report based on the current map state. The report will include the current map view, the current active legend, the names of all active layer, the coordinates of the map center, the date the report was generated and a link to map at the time the report was generated.
 
-Search
-The search tool opens up a small window just below the Map Buttons which will allow you to search for a location by coordinates or using a place name or address. When the search finds a location, it places a marker on the map for you to identify the location. To remove the marker just click the “Clear” button in the search window.
-You can open and close the search window by clicking on the Search button at any time.
 
+
+
+###Measurement Tool
+
+The measure tool is activated by clicking on the dashed arrow just below the zoom buttons. Clicking anywhere on the map places the start location and clicking again creates a line with a measurement between the two points. You can then extent the measurement link an additional location or click on last point to close the line. 
+Once you have closed a measurement line you can create additional measurements or click on the dashed arrow to remove all measurements and start over.
+
+IMG
 
 
 
 ###Draw Tools
 
-The Draw Tools allow you to make custom annotations directly on the map which include measurements, markers, shapes and lines.
-
-Measurements
-
-The measure tool is activated by clicking on the dashed arrow just below the zoom buttons. Clicking anywhere on the map places the start location and clicking again creates a line with a measurement between the two points. You can then extent the measurement link an additional location or click on last point to close the line. 
-Once you have closed a measurement line you can create additional measurements or click on the dashed arrow to remove all measurements and start over.
-
-
-Lines, shapes and markers
-
-line
-polygon
-square
-circle 
-place marker
-edit
-delete
-
-Below the measurements tool are 5 buttons to create a line, polygon, square, circle or place a marker. Each of these can then be edited or deleted by using the two buttons at the bottom of the  Draw Tools bar.
+The Draw Tools allow you to make custom annotations directly on the map - below the measurement tool are 5 buttons to create a line, polygon, square, circle or place a marker. Each of these can then be edited or deleted by using the two buttons at the bottom of the  Draw Tools bar.
 
 To edit: Click on the “edit” button and move drawing vertices (or markers) as desired. Click “Save”.
 
 To delete: Click on the “delete” button. Next, click on the drawing or marker that you want to delete. Click “Save”.
 
+IMG
 
 
 
@@ -104,27 +83,35 @@ Base layers, or the background of the map, are tile layers developed and provide
 
 IMG
 
-The base layers menu can be opened by clicking on the “stacked layers” icon in the top right corner of the map.
+The base layers menu can be opened by clicking on the icon in the top right corner of the map.
+
 
 
 ###Legend
 
 The Legend is located in the bottom right corner of the map and contains layer information and legend display controls.
 
-|---					|---	|
+|						|			|
+|---------------------- |-----------|
 |Legend 				|This shows details for the selected legend tab. |
 |Legend Tabs 			|These tabs are located directly below the actual legend and allow you to switch between legends when multiple layers are active. To switch legends, click on the tab for the layer you wish to view the legend. You can hide the legend by clicking on the active legend tab. |
+
+IMG
 
 
 ###Feature Information
 
 Feature information is display when you hover or click on a point, line, or polygon of a layer. Information displayed when hovering usually only contains a few fields, while information displayed after a click usually contains more detailed information.
 
+IMG
 
 
 
+## Report Print Out
 
+to be added
 
+IMG
 
 
 
