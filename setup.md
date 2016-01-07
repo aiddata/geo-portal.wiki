@@ -4,10 +4,10 @@
 ##Copying files to server##
 
 - Clone repository
-- Run build script and provide path where you want it to put the files (ie: where you will be working on the page locally, or the directory where the page should exist on the server
-```
-bash /path/to/repo/clone/build.sh /path/to/desired/directory
-```
+- Run build script and provide path where you want it to put the files (ie: where you will be working on the page locally, or the directory where the page should exist on the server  
+  ```
+  bash /path/to/repo/clone/build.sh /path/to/desired/directory
+  ```
 - Your page should now be stood up
 
 ##Dependencies##
@@ -21,9 +21,9 @@ __PHP__
 * The “gd” and "Curl" PHP modules must be installed on your server (details on how to install this below)
 
 
-##Installing PHP package on to server##
+##Installing PHP packages on to server##
 
 * access terminal on server directly, via ssh or contact the server administrator to help you get access or do this for you
-enter: “sudo apt-get install php5-gd”
-enter: “sudo apt-get install php5-curl”
-* restart webserver (for apache, enter: “sudo service apache2 restart”)
+enter: ```sudo apt-get install php5-gd```
+enter: ```sudo apt-get install php5-curl```
+* restart webserver (for apache, enter: ```sudo service apache2 restart```)
