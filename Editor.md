@@ -14,7 +14,8 @@ Layers are the fundamental component of the Toolbox and define a dataset that is
 
 ### Layer Fields
 
-
+|field 						|description |
+|---------------------------|------------|
 |title (required)   		|name that will be displayed in toolbox |
 |group (required)  			|group used for displaying multiple layers at the same time (this is NOT the section name that layers are displayed under in the toolbox. See “Categories” above) |
 |type (required)    		|options: layer, sublayer<br>layer is used for basic layers which do not belong to a group<br>subblayer is used for any layer which belongs to a group |
