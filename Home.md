@@ -16,3 +16,5 @@ stuff
 ##Example Sites
 
 [Nepal 2015 Earthquake Information Portal](http://labs.aiddata.org/nepal-quake/)
+
+[World Bank Value for Money Analysis](http://labs.aiddata.org/wbvfm/)
