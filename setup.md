@@ -3,10 +3,10 @@
 
 ##Copying files to server##
 
-- Clone repository
+- Download [itpir/carto-template](/itpir/carto-template) repository ZIP from GitHub and extract files
 - Run build script and provide path where you want it to put the files (ie: where you will be working on the page locally, or the directory where the page should exist on the server  
   ```
-  bash /path/to/repo/clone/build.sh /path/to/desired/directory
+  bash /path/to/repo/carto-template-master/build.sh /path/to/desired/directory
   ```
 - Your page should now be stood up
 
