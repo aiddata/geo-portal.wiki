@@ -3,9 +3,12 @@
 
 ##Copying files to server##
 
-access server directly or via FTP client (eg: FileZilla)
-copy contents of main folder to the directory you want them to exist in on server
-
+- Clone repository
+- Run build script and provide path where you want it to put the files (ie: where you will be working on the page locally, or the directory where the page should exist on the server
+```
+bash /path/to/repo/clone/build.sh /path/to/desired/directory
+```
+- Your page should now be stood up
 
 ##Dependencies##
 	
