@@ -64,9 +64,8 @@ IMG
 
 After uploading your data you can use the resulting table to create a visualization. Visualizations take data from a table (or multiple tables) and allow you style them with a range of features and options.
 
-[test][imgs/cartodb_newviz.png]
 
-There are several methods for styling your vizualizations including categories which colors you data based on a specified field of the table the data is built from. 
+There are several methods for styling your visualizations including categories which colors you data based on a specified field of the table the data is built from. 
 
 
 ###Visualization Keys
