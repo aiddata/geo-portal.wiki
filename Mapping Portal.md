@@ -42,13 +42,12 @@ Map buttons are located in the top left corner of the map and provide several us
 
 IMG
 
-|Button |Description 	|
-|---	|---		 	|
-Toggle Draw Tools 	 	|This button toggles the draw tools located along the left side of the map below the Map Buttons. The Draw Tools provide the ability to draw a variety of shapes on the map as well as measure distances (more details on Draw Tools below). |
-|Generate Link 			|The Generate Link button saves the current map state to a URL that you can bookmark and revisit later or share with others. After clicking on the Generate Link button the address bar will automatically be updated and is ready to be copied or bookmarked. |
-|Print Report 			|Use the Print Report button to generate a one page PDF report based on the current map state. The report will include the current map view, the current active legend, the names of all active layer, the coordinates of the map center, the date the report was generated and a link to map at the time the report was generated. |
-|Search 				|The search tool opens up a small window just below the Map Buttons which will allow you to search for a location by coordinates or using a place name or address. When the search finds a location, it places a marker on the map for you to identify the location. To remove the marker just click the “Clear” button in the search window.
-You can open and close the search window by clicking on the Search button at any time.|
+|Button |Description
+|---	|---
+Toggle Draw Tools 	 	|This button toggles the draw tools located along the left side of the map below the Map Buttons. The Draw Tools provide the ability to draw a variety of shapes on the map as well as measure distances (more details on Draw Tools below).
+|Generate Link 			|The Generate Link button saves the current map state to a URL that you can bookmark and revisit later or share with others. After clicking on the Generate Link button the address bar will automatically be updated and is ready to be copied or bookmarked.
+|Print Report 			|Use the Print Report button to generate a one page PDF report based on the current map state. The report will include the current map view, the current active legend, the names of all active layer, the coordinates of the map center, the date the report was generated and a link to map at the time the report was generated.
+|Search 				|The search tool opens up a small window just below the Map Buttons which will allow you to search for a location by coordinates or using a place name or address. When the search finds a location, it places a marker on the map for you to identify the location. To remove the marker just click the “Clear” button in the search window. <br> You can open and close the search window by clicking on the Search button at any time.
 
 
 
@@ -91,10 +90,10 @@ The base layers menu can be opened by clicking on the icon in the top right corn
 
 The Legend is located in the bottom right corner of the map and contains layer information and legend display controls.
 
-|						|			|
-|---------------------- |-----------|
-|Legend 				|This shows details for the selected legend tab. |
-|Legend Tabs 			|These tabs are located directly below the actual legend and allow you to switch between legends when multiple layers are active. To switch legends, click on the tab for the layer you wish to view the legend. You can hide the legend by clicking on the active legend tab. |
+|						|			
+|---					 |---
+|Legend 				|This shows details for the selected legend tab.
+|Legend Tabs 			|These tabs are located directly below the actual legend and allow you to switch between legends when multiple layers are active. To switch legends, click on the tab for the layer you wish to view the legend. You can hide the legend by clicking on the active legend tab.
 
 IMG
 
