@@ -35,7 +35,7 @@ There are several methods for styling your visualizations including categories w
 
 
 ###Visualization Keys
-Visualization Keys are a unique ID’s for a visualization. You can find the key in the url of the visualization page in CartoDB (ex. key is in bold: https://aiddata.cartodb.com/viz/851a1a18-7dfd-11e3-92b8-1fcb8db86b9b/map) This is what you use to tell the Editor which visualization to display (See the Editor’s “Layer Fields” above and the “Updating the Mapping Portal” section below to see how keys are used.
+Visualization Keys are a unique ID’s for a visualization. You can find the key in the url of the visualization page in CartoDB (ex. key is in bold: https://aiddata.cartodb.com/viz/e56946d2-b61d-11e5-9c0a-0e3ff518bd15/map) This is what you use to tell the Editor which visualization to display (See the Editor’s “Layer Fields” above and the “Updating the Mapping Portal” section below to see how keys are used.
 
 
 

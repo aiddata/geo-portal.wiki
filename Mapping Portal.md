@@ -4,7 +4,7 @@
 This section covers the features of the main Mapping Portal which the public can use. Features will be broken into two categories: Toolbox and Map. Below you can see each of these sections in the Mapping Portal.
 
 
-IMGS
+![](imgs/main.png)
 
 
 
@@ -12,7 +12,8 @@ IMGS
 
 The Layers Toolbox is located on the left of the Mapping Portal page and provides the user with information on layers and control over what layers/filters are visible on the map. 
 
-IMG
+!(imgs/toolbox/toolbox_main.png)
+
 
 |Feature 			|Description 	
 |---				|---			
@@ -56,8 +57,8 @@ IMG
 
 ###Measurement Tool
 
-The measure tool is activated by clicking on the dashed arrow just below the zoom buttons. Clicking anywhere on the map places the start location and clicking again creates a line with a measurement between the two points. You can then extent the measurement link an additional location or click on last point to close the line. 
-Once you have closed a measurement line you can create additional measurements or click on the dashed arrow to remove all measurements and start over.
+The measure tool is activated by clicking on the button just below the zoom buttons. Clicking anywhere on the map places the start location and clicking again creates a line with a measurement between the two points. Additional clicks will create polygons and update the measurements with path distance as well as area. When you have completed your shape, click "finish measurement" in the tooltip. 
+Once you have closed a measurement you can create additional measurements or click on existing measurements for the option to center on them or delete them.
 
 IMG
 
