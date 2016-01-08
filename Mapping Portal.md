@@ -12,7 +12,7 @@ This section covers the features of the main Mapping Portal which the public can
 
 The Layers Toolbox is located on the left of the Mapping Portal page and provides the user with information on layers and control over what layers/filters are visible on the map. 
 
-!(imgs/toolbox/toolbox_main.png)
+[](imgs/toolbox/toolbox_main.png)
 
 
 |Feature 			|Description 	
