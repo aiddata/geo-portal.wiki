@@ -49,6 +49,7 @@ Toggle Draw Tools 	 	|This button toggles the draw tools located along the left 
 |Print Report 			|Use the Print Report button to generate a one page PDF report based on the current map state. The report will include the current map view, the current active legend, the names of all active layer, the coordinates of the map center, the date the report was generated and a link to map at the time the report was generated.
 |Search 				|The search tool opens up a small window just below the Map Buttons which will allow you to search for a location by coordinates or using a place name or address. When the search finds a location, it places a marker on the map for you to identify the location. To remove the marker just click the “Clear” button in the search window. <br> You can open and close the search window by clicking on the Search button at any time.
 
+IMG
 
 
 
